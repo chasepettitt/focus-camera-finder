@@ -125,6 +125,14 @@ text and reduced motion preferences.
 Concept imagery has been generated with AI assistance
 for use during the design and prototyping process.
 
+## Research and validation
+
+The current design is informed by personal experience and initial hypotheses, rather than completed user research. Planned testing will explore whether beginners understand the questions, can compare options and recognise the total cost of a camera and lens.
+
+Recommendations should explain their reasoning, limitations and data freshness. No camera recommendation or accessibility compliance is claimed until validated.
+
+Follow planned work through the [issue tracker](https://github.com/chasepettitt/focus-camera-finder/issues).
+
 ---
 
 Designed by [Chase Pettitt](https://github.com/chasepettitt)
