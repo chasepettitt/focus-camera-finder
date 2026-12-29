@@ -7,7 +7,9 @@ choose their first camera with confidence.
 
 **Content Design · UX/UI Design · Front-End Development**
 
-> Project status — In progress
+![Status](https://img.shields.io/badge/Status-In%20Progress-C5FA36?style=flat-square)
+![Complexity](https://img.shields.io/badge/Complexity-Intermediate-C5FA36?style=flat-square)
+![Design](https://img.shields.io/badge/Design-Figma-C5FA36?style=flat-square)
 
 ---
 
