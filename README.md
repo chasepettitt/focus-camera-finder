@@ -1,6 +1,6 @@
-![FOCUS – Find your first camera with confidence](focus-banner.png)
+![FOCUS - Find your first camera with confidence](focus-banner.png)
 
-# FOCUS — A photography platform for beginners
+# FOCUS - A photography platform for beginners
 
 FOCUS is an independent photography platform in design. It aims to help first-time buyers choose a camera, understand which lens they need and compare the full cost of buying new or second-hand.
 
