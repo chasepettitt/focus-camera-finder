@@ -1,9 +1,8 @@
 ![FOCUS – Find your first camera with confidence](focus-banner.png)
 
-# FOCUS — Camera Finder
+# FOCUS — A photography platform for beginners
 
-A beginner-friendly camera finder designed to help people
-choose their first camera with confidence.
+FOCUS is an independent photography platform in design. It aims to help first-time buyers choose a camera, understand which lens they need and compare the full cost of buying new or second-hand.
 
 **Content Design · UX/UI Design · Front-End Development**
 
@@ -39,6 +38,28 @@ decisions without requiring technical photography knowledge?
 - Make the total cost of photography equipment clearer.
 - Reduce unnecessary complexity and cognitive load.
 - Create an accessible, responsive experience.
+
+## What I’m designing
+
+The first Figma prototype will use sample offers and scripted conversations. Live prices and an AI assistant are future proposals.
+
+| Area | What a beginner could do |
+|---|---|
+| [Discover](https://github.com/chasepettitt/focus-camera-finder/issues/1) | Answer questions about experience, budget and what they want to photograph. Get a shortlist with reasons for each suggestion. |
+| [Ask FOCUS](https://github.com/chasepettitt/focus-camera-finder/issues/2) | Ask follow-up questions about camera settings, lenses and accessories. Choose which finder answers to share with the assistant. |
+| [Compare](https://github.com/chasepettitt/focus-camera-finder/issues/3) | See how differences between two cameras affect everyday photos, such as keeping a running dog in focus. |
+| [Shop](https://github.com/chasepettitt/focus-camera-finder/issues/4) | Compare new and second-hand offers, including the lens, condition, warranty and delivery, before visiting a retailer. |
+| [Learn](https://github.com/chasepettitt/focus-camera-finder/issues/5) | Read short photography guides and return to the shortlist without losing progress. |
+
+### An example journey
+
+> “I want to photograph my dog running on the beach. I have £600 to spend. Do I need another lens?”
+
+Discover would ask how close the buyer can get to their dog. Compare would show what each included lens can capture from that distance. If the buyer still had questions, Ask FOCUS could explain when a longer lens would help. Shop would show whether the whole kit fits the £600 budget.
+
+### How FOCUS could earn money
+
+Retailers could pay FOCUS a commission when someone buys through an affiliate link. I plan to explain this beside each relevant link. Commission would have no influence on camera recommendations or the order of offers. Retailers would handle purchases.
 
 ## My role
 
@@ -99,20 +120,26 @@ lime accents and photography-led layouts.
 
 ## Project roadmap
 
+### Completed design work
+
 - [x] Define the project and problem statement
 - [x] Establish the visual identity
 - [x] Create typography and colour variables
 - [x] Develop initial UI components
 - [x] Design the desktop homepage hero
-- [ ] Complete homepage design
-- [ ] Design the camera finder journey
-- [ ] Design camera comparison screens
-- [ ] Create responsive mobile layouts
-- [ ] Conduct usability testing
-- [ ] Develop the website
-- [ ] Test accessibility
-- [ ] Deploy the website
-- [ ] Document findings and improvements
+
+### Next · Prototype the buying journey
+
+- [ ] [Design the finder questions and recommendations](https://github.com/chasepettitt/focus-camera-finder/issues/1)
+- [ ] [Compare two camera kits in plain English](https://github.com/chasepettitt/focus-camera-finder/issues/3)
+- [ ] [Show new and second-hand offers](https://github.com/chasepettitt/focus-camera-finder/issues/4) and [define how affiliate links would work](https://github.com/chasepettitt/focus-camera-finder/issues/6)
+- [ ] [Prototype Ask FOCUS](https://github.com/chasepettitt/focus-camera-finder/issues/2) and [write the first photography guides](https://github.com/chasepettitt/focus-camera-finder/issues/5)
+- [ ] [Finish the homepage and connect the desktop and mobile layouts](https://github.com/chasepettitt/focus-camera-finder/issues/7)
+
+### Then · Test, build and publish
+
+- [ ] [Test with first-time buyers and document improvements](https://github.com/chasepettitt/focus-camera-finder/issues/8)
+- [ ] [Build the website, test accessibility and deploy to GitHub Pages](https://github.com/chasepettitt/focus-camera-finder/issues/9)
 
 ## Accessibility
 
